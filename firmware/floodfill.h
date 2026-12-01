@@ -2,7 +2,7 @@
  * floodfill.h — Module « boîte noire » de résolution de labyrinthe (flood fill)
  *
  * Transparence IA : le contenu a été généré presque entièrement par l'IA,
- * à partir d'une simple consigne de l'enseignant.
+ * à partir des consignes de l'enseignant.
  *
  * ------------------------------------------------------------------
  * UTILISATION
